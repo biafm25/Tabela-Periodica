@@ -1,0 +1,676 @@
+*{ margin: 0;}
+.body{margin: 0;}
+@font-face {
+    font-family: "Comfortaa";
+    src: url(fonte/Comfortaa-Regular.ttf);}
+.border{border: 2px solid black;
+width: 100px;
+height: 80px ;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);}
+
+#invisivel{border:hidden;
+box-shadow: none ;}
+
+td{width: 5%;
+font-size: 15px;}
+/* H */
+#hidrogenio{background-color: rgb(255, 220, 146);
+text-align: center;
+font-family: "Comfortaa";
+padding: 5px;}
+#H{text-align: left;}
+/* He */
+#helio{background-color: rgb(106, 145, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #He{text-align: left;}
+/* Li */
+#litio{background-color: rgb(130, 106, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Li{text-align: left;}
+/* Be */
+#berilio{background-color: rgb(164, 153, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Be{text-align: left;}
+/* B */
+#boro{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #B{text-align: left;}
+/* C */
+#carbono{background-color: rgb(255, 220, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #C{text-align: left;}
+    /* N */
+#nitrogenio{background-color: rgb(255, 220, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #N{text-align: left;}
+    /* O */
+#oxigenio{background-color: rgb(255, 220, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #O{text-align: left;}
+    /* F */
+#fluor{background-color: rgb(146, 221, 255);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #F{text-align: left;}
+/* Ne */
+#neonio{background-color: rgb(106, 145, 196);
+text-align: center;
+font-family: "Comfortaa";
+padding: 5px;}
+#Ne{text-align: left;}
+/* Na */
+#sodio{background-color: rgb(130, 106, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Na{text-align: left;}
+/* Mg */
+#magnesio{background-color: rgb(164, 153, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Mg{text-align: left;}          
+/* Al */
+#aluminio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Al{text-align: left;}
+/* Si */
+#silicio{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Si{text-align: left;}
+/* P */
+#fosforo{background-color: rgb(255, 220, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #P{text-align: left;} 
+/* S */
+#enxofre{background-color: rgb(255, 220, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #S{text-align: left;}
+/* Cl */
+#cloro{background-color: rgb(146, 221, 255);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Cl{text-align: left;}
+/* Ar */
+#argonio{background-color: rgb(106, 145, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ar{text-align: left;}
+/* K */
+#potassio{background-color: rgb(130, 106, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #K{text-align: left;}
+/* Ca */
+#calcio{background-color: rgb(164, 153, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ca{text-align: left;}
+/* Sc */
+#escandio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Sc{text-align: left;}
+/* Ti */
+#titanio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ti{text-align: left;} 
+/* V */
+#vanadio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #V{text-align: left;} 
+/* Cr */
+#cromio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Cr{text-align: left;} 
+/* Mn */
+#manganes{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Mn{text-align: left;} 
+/* Fe */
+#ferro{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Fe{text-align: left;} 
+/* Co */
+#cobalto{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Co{text-align: left;} 
+/* Ni */
+#niquel{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ni{text-align: left;}
+/* Cu */
+#cobre{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Cu{text-align: left;} 
+/* Zn */
+#zinco{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Zn{text-align: left;}
+/* Ga */
+#galio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ga{text-align: left;} 
+/* Ge */
+#germanio{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ge{text-align: left;} 
+/* As */
+#arsenio{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #As{text-align: left;}
+/* Se */
+#selenio{background-color: rgb(255, 220, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Se{text-align: left;} 
+/* Br */
+#bromo{background-color: rgb(146, 221, 255);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Br{text-align: left;} 
+/* Kr */
+#criptonio{background-color: rgb(106, 145, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Kr{text-align: left;}
+/* Rb */
+#rubidio{background-color: rgb(130, 106, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Rb{text-align: left;}
+/* Sr */
+#estroncio{background-color: rgb(164, 153, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Sr{text-align: left;}
+/* Zr */
+#zirconio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Zr{text-align: left;}
+    /* Y */
+#itrio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Y{text-align: left;}
+/* Nb */
+#niobio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Nb{text-align: left;}
+/* Mo */
+#molibdenio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Mo{text-align: left;}
+/* Tc */
+#tecnecio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Tc{text-align: left;}
+/* Ru */
+#rutenio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ru{text-align: left;}
+/* Rh */
+#rodio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Rh{text-align: left;}
+/* Pd */
+#paladio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Pd{text-align: left;}
+/* Ag */
+#prata{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ag{text-align: left;}
+/* Cd */
+#cadmio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Cd{text-align: left;}
+/* In */
+#indio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #In{text-align: left;}
+/* Sn */
+#estanho{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Sn{text-align: left;}
+/* Sb */
+#antimonio{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Sb{text-align: left;}
+/* Te */
+#telurio{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Te{text-align: left;}
+/* I */
+#iodo{background-color: rgb(146, 221, 255);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #I{text-align: left;}
+/* Xe */
+#xenonio{background-color: rgb(106, 145, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Xe{text-align: left;}       
+/* Cs */
+#cesio{background-color: rgb(130, 106, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Cs{text-align: left;} 
+/* Ba */
+#bario{background-color: rgb(164, 153, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ba{text-align: left;} 
+/* Hf */
+#hafnio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Hf{text-align: left;}  
+/* Rf */
+#rutherfordio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ta{text-align: left;}
+/* Db */
+#dubnio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Db{text-align: left;}              
+/* Sg */
+#seaborgio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Sg{text-align: left;}
+/* Bh */
+#bohrio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Bh{text-align: left;}
+/* Hs */
+#hassio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Hs{text-align: left;}
+/* Mt */
+#meitnerio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Mt{text-align: left;}
+/* Ds */
+#darmstadtio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ds{text-align: left;}
+/* Rg */
+#roentgenio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Rg{text-align: left;}
+/* Cn */
+#copernicio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Cn{text-align: left;}
+/* Nh */
+#nihonio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Nh{text-align: left;}
+/* Fl */
+#flerovio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Fl{text-align: left;}
+/* Mc */
+#moscovio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Mc{text-align: left;}
+/* Lv */
+#livermorio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Lv{text-align: left;}
+/* K */
+#tenessino{background-color: rgb(146, 221, 255);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ts{text-align: left;}
+/* Og */
+#oganessonio{background-color: rgb(106, 145, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Og{text-align: left;}
+/* Ta */
+#tantalo{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ta{text-align: left;} 
+/* W */
+#tungstenio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #W{text-align: left;} 
+/* Re */
+#renio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Re{text-align: left;} 
+/* Os */
+#osmio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Os{text-align: left;} 
+/* Ir */
+#iridio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ir{text-align: left;} 
+/* Pt */
+#platina{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Pt{text-align: left;} 
+/* Au */
+#ouro{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Au{text-align: left;} 
+/* Hg */
+#mercurio{background-color: rgb(114, 168, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Hg{text-align: left;} 
+/* Tl */
+#talio{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Tl{text-align: left;} 
+/* Pb */
+#chumbo{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Pb{text-align: left;} 
+/* Bi */
+#bismuto{background-color: rgb(238, 203, 223);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Bi{text-align: left;} 
+/* Po */
+#polonio{background-color: rgb(231, 146, 146);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Po{text-align: left;} 
+/* At */
+#astato{background-color: rgb(146, 221, 255);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #At{text-align: left;} 
+/* Rn */
+#radonio{background-color: rgb(106, 145, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Rn{text-align: left;} 
+/* Fr */
+#francio{background-color: rgb(130, 106, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Fr{text-align: left;} 
+/* Ra */
+#radio{background-color: rgb(164, 153, 196);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ra{text-align: left;}
+/* La */
+#lantanio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #La{text-align: left;}
+/* Ce */
+#cerio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ce{text-align: left;}
+/* Pr */
+#praseodimio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Pr{text-align: left;}    
+/* Nd */
+#neodimio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Nd{text-align: left;}
+/* Pm */
+#promecio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Pm{text-align: left;}
+/* Sm */
+#samario{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Sm{text-align: left;}
+/* Eu */
+#europio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Eu{text-align: left;}
+/* Gd */
+#gadolinio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Gd{text-align: left;}
+/* Tb */
+#terbio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Tb{text-align: left;}
+/* Dy */
+#disprosio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Dy{text-align: left;}
+/* Ho */
+#holmio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ho{text-align: left;}
+/* Er */
+#erbio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Er{text-align: left;}
+/* Tm */
+#tulio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Tm{text-align: left;}
+/* Yb */
+#iterbio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Yb{text-align: left;}
+/* Lu */
+#lutecio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Lu{text-align: left;}
+/* La */
+#lantanio{background-color: rgb(243, 178, 141);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #La{text-align: left;}
+/* Ac */
+#actinio{background-color: rgb(141, 243, 166);
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;}
+    #Ac{text-align: left;}
+.naometais{ background-color: rgb(255, 220, 146);}
+.metaisalcalinos{ background-color: rgb(130, 106, 196);}
+.semimetais{ background-color: rgb(231, 146, 146);}
+.outrosmetais{ background-color: rgb(238, 203, 223);}
+.lantanideos{ background-color: rgb(243, 178, 141);}
+.gasesnobres{ background-color: rgb(106, 145, 196);}
+.metaisalcalinosterrosos{ background-color: rgb(164, 153, 196);}
+.halogenios{ background-color: rgb(146, 221, 255);}
+.metaistransicao{ background-color: rgb(114, 168, 141);}
+.actinidios{ background-color: rgb(141, 243, 166);}
+
+
+
+.box{
+    width: 30px;
+    height: 30px;
+    margin-right: 4px;
+    display: inline-block;
+}
+.legenda{
+    display: flex;
+    align-items: center;
+    font-family: "Comfortaa";
+    font-weight: bold;
+}
+.seta{
+    text-align: center;
+    font-family: "Comfortaa";
+    padding: 5px;
+    font-weight: bold;
+}
